@@ -1,0 +1,17 @@
+/*
+  Home page layout styles.
+
+  The container sets up a flexbox column that allows the navigation
+  bar to float above the content. The main area currently contains
+  no content but occupies the available vertical space.
+*/
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+}
